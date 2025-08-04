@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ชื่อของคุณ | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800 font-sans">
+
+    <header class="bg-white shadow-md fixed w-full z-10 top-0">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-indigo-600">win</a>
+            <div class="hidden md:flex space-x-6">
+                <a href="#about" class="text-gray-600 hover:text-indigo-600">เกี่ยวกับฉัน</a>
+                <a href="#projects" class="text-gray-600 hover:text-indigo-600">ผลงาน</a>
+                <a href="#skills" class="text-gray-600 hover:text-indigo-600">ทักษะ</a>
+                <a href="#contact" class="text-gray-600 hover:text-indigo-600">ติดต่อ</a>
+            </div>
+            <button id="menu-button" class="md:hidden text-gray-600 text-2xl">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden bg-white text-center py-4">
+            <a href="#about" class="block py-2 text-gray-600 hover:text-indigo-600">เกี่ยวกับฉัน</a>
+            <a href="#projects" class="block py-2 text-gray-600 hover:text-indigo-600">ผลงาน</a>
+            <a href="#skills" class="block py-2 text-gray-600 hover:text-indigo-600">ทักษะ</a>
+            <a href="#contact" class="block py-2 text-gray-600 hover:text-indigo-600">ติดต่อ</a>
+        </div>
+    </header>
+
+    <main class="mt-20">
+        <section class="bg-indigo-600 text-white py-20 md:py-32" id="hero">
+            <div class="container mx-auto text-center px-4">
+                <img src="https://via.placeholder.com/150" alt="รูปโปรไฟล์" class="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-white shadow-lg">
+                <h1 class="text-4xl md:text-6xl font-bold mb-2">สวัสดีครับ ผมคือ [win]</h1>
+                <p class="text-xl md:text-2xl mb-8">ตำแหน่งของคุณ หรือ คำโปรยสั้นๆ</p>
+                <a href="#projects" class="bg-white text-indigo-600 font-bold py-3 px-6 rounded-full shadow-lg hover:bg-gray-200 transition duration-300">ดูผลงานของฉัน</a>
+            </div>
+        </section>
+
+        <section class="py-20" id="about">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-10">เกี่ยวกับฉัน</h2>
+                <div class="max-w-3xl mx-auto text-lg leading-relaxed text-center">
+                    <p class="mb-4">เขียนประวัติส่วนตัวสั้น ๆ ที่น่าสนใจเกี่ยวกับตัวคุณ ประสบการณ์ และเป้าหมายในสายอาชีพ</p>
+                    <p>ยกตัวอย่างเช่น ผมเป็นนักพัฒนาเว็บที่มีความหลงใหลในการสร้างสรรค์เว็บไซต์ที่สวยงามและใช้งานง่าย ผมมีประสบการณ์ในการใช้ HTML, CSS, JavaScript และ Frameworks ต่างๆ</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-gray-200 py-20" id="projects">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-10">ผลงาน</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300">
+                        <img src="https://via.placeholder.com/400x250" alt="โปรเจกต์ 1" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">ชื่อโปรเจกต์ 1</h3>
+                            <p class="text-gray-600 text-sm mb-4">คำอธิบายสั้น ๆ เกี่ยวกับโปรเจกต์นี้และเทคโนโลยีที่ใช้</p>
+                            <a href="#" class="text-indigo-600 font-bold hover:underline">ดูโปรเจกต์ <i class="fas fa-arrow-right ml-1"></i></a>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300">
+                        <img src="https://via.placeholder.com/400x250" alt="โปรเจกต์ 2" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">ชื่อโปรเจกต์ 2</h3>
+                            <p class="text-gray-600 text-sm mb-4">คำอธิบายสั้น ๆ เกี่ยวกับโปรเจกต์นี้และเทคโนโลยีที่ใช้</p>
+                            <a href="#" class="text-indigo-600 font-bold hover:underline">ดูโปรเจกต์ <i class="fas fa-arrow-right ml-1"></i></a>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300">
+                        <img src="https://via.placeholder.com/400x250" alt="โปรเจกต์ 3" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">ชื่อโปรเจกต์ 3</h3>
+                            <p class="text-gray-600 text-sm mb-4">คำอธิบายสั้น ๆ เกี่ยวกับโปรเจกต์นี้และเทคโนโลยีที่ใช้</p>
+                            <a href="#" class="text-indigo-600 font-bold hover:underline">ดูโปรเจกต์ <i class="fas fa-arrow-right ml-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20" id="skills">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-10">ทักษะ</h2>
+                <div class="flex flex-wrap justify-center gap-4 max-w-4xl mx-auto">
+                    <span class="bg-indigo-100 text-indigo-800 text-sm font-semibold px-4 py-2 rounded-full">HTML</span>
+                    <span class="bg-indigo-100 text-indigo-800 text-sm font-semibold px-4 py-2 rounded-full">CSS</span>
+                    <span class="bg-indigo-100 text-indigo-800 text-sm font-semibold px-4 py-2 rounded-full">Tailwind CSS</span>
+                    <span class="bg-indigo-100 text-indigo-800 text-sm font-semibold px-4 py-2 rounded-full">JavaScript</span>
+                    <span class="bg-indigo-100 text-indigo-800 text-sm font-semibold px-4 py-2 rounded-full">React</span>
+                    <span class="bg-indigo-100 text-indigo-800 text-sm font-semibold px-4 py-2 rounded-full">Git</span>
+                    <span class="bg-indigo-100 text-indigo-800 text-sm font-semibold px-4 py-2 rounded-full">Figma</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-gray-200 py-20" id="contact">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">ติดต่อฉัน</h2>
+                <p class="text-lg mb-8">คุณสามารถติดต่อฉันผ่านช่องทางต่อไปนี้</p>
+                <div class="flex justify-center space-x-6 text-3xl">
+                    <a href="mailto:your.email@example.com" class="text-indigo-600 hover:text-indigo-800 transition-colors duration-300">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/yourprofile" target="_blank" class="text-indigo-600 hover:text-indigo-800 transition-colors duration-300">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://github.com/yourusername" target="_blank" class="text-indigo-600 hover:text-indigo-800 transition-colors duration-300">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 text-white py-6">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; <span id="year"></span> ชื่อของคุณ. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('menu-button').addEventListener('click', function() {
+            var mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+
+</body>
+</html>
